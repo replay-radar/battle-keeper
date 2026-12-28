@@ -1,6 +1,7 @@
 # Battle keeper
 
-A mod for World of Tanks that saves the results of your battles on your own computer.
+A mod for World of Tanks that saves the results of your battles on your own computer. If you leave a
+battle early, it may request the results from Wargaming through the game's existing connection.
 
 **[How to set it up without the application](SETUP.md)**: where to put `settings.json` and which folders to create.
 

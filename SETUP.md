@@ -39,8 +39,9 @@ the folder `mods` from `2-standalone-setup` into `<game>`.
 ## How to see that it works
 
 - After the start of the game, `status.json` appears beside `settings.json`.
-- After a battle, a `.wrrbattle` file with its results appears in `battles`. If you leave a battle early, the file gets
-  its results later, in the garage.
+- After a battle, a `.wrrbattle` file with its results appears in `battles`. If you leave a battle early, the mod may
+  request the results from Wargaming later, in the garage, through the game's existing connection. The results are
+  saved only on your computer.
 - If replay recording is off or keeps only the last battle, a copy of the replay (`.wrrreplay`) appears there too.
 - To read a `.wrrbattle` file without the application, run `python read_battle.py <file>` with
   [read_battle.py](3-mod-source/read_battle.py).
