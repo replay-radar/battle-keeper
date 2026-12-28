@@ -1,6 +1,7 @@
-WoT Replay Radar: battle keeper 1.0.0 - setup files for review
+Battle keeper 1.0.0 - setup files for review
 
-The application WoT Replay Radar installs this mod. The application has no public release yet, so this archive holds
+The desktop application Replay Radar installs this mod. Its earlier name was WoT Replay Radar: the files of version
+1.0.0 and the folder of its data still carry that name. The application has no public release yet, so this archive holds
 what its installation writes, the code that writes it, and a copy of the mod that can be tested without it.
 
 1-what-the-application-writes

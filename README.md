@@ -1,8 +1,8 @@
 # Battle keeper
 
 A mod for World of Tanks that saves the results of your battles on your own computer. It is installed by the desktop
-application WoT Replay Radar, which has no public release yet. Without the settings file that the application creates,
-the mod does nothing.
+application Replay Radar, which has no public release yet. Without the settings file that the application creates, the
+mod does nothing. The earlier name of the application, WoT Replay Radar, remains in the files of version 1.0.0.
 
 This repository holds the setup files and the source of version 1.0.0 for the review on the Mod Hub.
 
