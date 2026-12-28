@@ -19,12 +19,12 @@ nothing. In file and folder names the application is called WotReplayRadar.
     %LOCALAPPDATA%\WotReplayRadar\mod-status
   The name 570444382ec03494 is made from the path of the game folder, so it differs for another path.
 
-2-ready-to-test
-  The submitted package with a settings file for a test. Unlike the application's file, this one was written by hand:
-  it keeps the output inside the game folder, so that no path has to be edited.
-  1. Copy the folder "mods" into the game folder (World of Tanks 2.4.2.2).
-  2. Start the game. mods/configs/wrr.battle_keeper/test-status.json appears and lists what the mod found.
-  3. Play a battle to its end. By design a .wrrbattle file appears in mods/configs/wrr.battle_keeper/test-battles.
+2-standalone-setup
+  The mod with a settings file for use without the application. The paths in it start from the game folder, so nothing
+  has to be changed. SETUP.md gives the same steps in full.
+  1. Close the game and copy the folder "mods" into the game folder (World of Tanks 2.4.2.2).
+  2. Start the game. mods/configs/wrr.battle_keeper/status.json appears and lists what the mod found.
+  3. Play a battle. A .wrrbattle file appears in mods/configs/wrr.battle_keeper/battles.
   4. To see its content:  python 3-mod-source/read_battle.py <file>   (Python 2.7 or 3)
   To remove: close the game, delete the package and the folder mods/configs/wrr.battle_keeper.
 

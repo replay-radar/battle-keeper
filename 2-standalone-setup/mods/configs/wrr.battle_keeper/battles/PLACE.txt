@@ -1,0 +1,1 @@
+The mod saves battles in this folder. It never creates the folder itself.

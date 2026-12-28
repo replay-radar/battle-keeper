@@ -1,0 +1,4 @@
+{
+  "battles": "./mods/configs/wrr.battle_keeper/battles",
+  "status": "./mods/configs/wrr.battle_keeper/status.json"
+}
