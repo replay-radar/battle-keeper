@@ -1,0 +1,6 @@
+<root>
+  <id>wrr.battle_keeper</id>
+  <version>1.0.0</version>
+  <name>WoT Replay Radar: battle keeper</name>
+  <description>Keeps the results of your battles on this computer for the WoT Replay Radar application.</description>
+</root>
