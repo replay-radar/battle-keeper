@@ -1,8 +1,7 @@
-Battle keeper 1.0.0 - setup files for review
+Battle keeper 1.0.0 - setup files
 
-The desktop application Replay Radar installs this mod. Its earlier name was WoT Replay Radar: the files of version
-1.0.0 and the folder of its data still carry that name. The application has no public release yet, so this archive holds
-what its installation writes, the code that writes it, and a copy of the mod that can be tested without it.
+The application Replay Radar installs this mod and creates its settings file. Without settings.json the mod does
+nothing. In file and folder names the application is called WotReplayRadar.
 
 1-what-the-application-writes
   settings.json                 The settings file as the application writes it on Windows. Only the user name in the
@@ -34,9 +33,6 @@ what its installation writes, the code that writes it, and a copy of the mod tha
   submitted package. SHA-256: 22d11a9c8a5cac5436f4d1dbac936302f989f30206141a1a7661c66f090c0b76
   The same source also builds a .mtmod package for the other game the application supports.
 
-WITHOUT settings.json THE MOD DOES NOTHING
-  It writes one line, "not started", to the game's output and stays inactive. It never creates the file itself.
-
 WHAT IT CHANGES WHILE THE GAME RUNS
   - If replay recording is off, it starts the game's own recorder for the session. The saved setting stays as it is.
     It copies the recording to its output folder and deletes its own recording, replays/wrr_battle_keeper.wotreplay.
@@ -48,8 +44,7 @@ WHAT IT CHANGES WHILE THE GAME RUNS
   It replaces no client function, shows nothing, changes no game file and opens no network connection of its own.
   The saved results include the nicknames of the players in the battle, as a replay does. They stay on the computer.
 
-STATE
-  The mod loads in World of Tanks 2.4.2.2, and the application's installation was used on a real game folder. The
-  automated tests pass outside the game. Saving a battle has not been confirmed in the live game yet.
+TESTED
+  The mod loads in World of Tanks 2.4.2.2. Saving a battle is tested outside the game only, not yet in a live battle.
 
 Not affiliated with or endorsed by Wargaming.
